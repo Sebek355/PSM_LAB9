@@ -43,10 +43,4 @@ Aplikacja pogodowa w Kotlinie i Jetpack Compose demonstrująca poprawną obsług
 ### Powiadomienie o zmianie pogody
 ![Powiadomienie](screenshots/powiadomienie.png)
 
-## Technologie
-* Kotlin
-* Jetpack Compose (Material 3)
-* `LocationManagerCompat`
-* `NotificationChannel` / `NotificationCompat`
-* `WorkManager` (`CoroutineWorker`)
-* Open-Meteo API
+
